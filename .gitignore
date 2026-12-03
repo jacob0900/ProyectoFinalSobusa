@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+*.zip
+jbook_sobusa_singlepage/_build/.doctrees/
+jbook_sobusa_singlepage/_build/jupyter_execute/
+jbook_sobusa_singlepage/log_build.txt
+jbook_sobusa_singlepage/sensibles_locales.txt

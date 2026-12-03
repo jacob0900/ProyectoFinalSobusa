@@ -1,0 +1,14 @@
+{
+ "celdas_maestro": 1335,
+ "conteo_md": {
+  "celdas": 1335,
+  "codigo": 494,
+  "tablas": 601,
+  "figuras": 144,
+  "textos": 428
+ },
+ "palabras_md": 273664,
+ "mb_md": 2.19,
+ "sha256_md": "011ab8e82d4a45b473a242a7a2eac006603abc50aacd49b3bd8bb66d0c1a2921",
+ "sensibles_en_md": {}
+}
